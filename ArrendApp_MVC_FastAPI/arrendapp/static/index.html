@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArrendApp</title>
+  <link rel="stylesheet" href="/static/css/styles.css"/>
+</head>
+<body>
+  <h1>Inventario de Viviendas</h1>
+  <div class="controls">
+    <input id="txtCiudad" placeholder="Filtrar por ciudad"/>
+    <label><input type="checkbox" id="chkDisponibles"> Solo disponibles</label>
+    <button id="btnBuscar">Buscar</button>
+  </div>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Título</th><th>Ciudad</th><th>Precio</th><th>Hab.</th><th>Baños</th><th>Estado</th></tr>
+    </thead>
+    <tbody id="viviendasBody"></tbody>
+  </table>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
